@@ -100,6 +100,12 @@ function M.setup()
   map("n", "<leader>e", "<cmd>NvimTreeToggle<CR>", "切换文件树")
   map("n", "<leader>a", "<cmd>AerialToggle!<CR>", "切换代码大纲")
 
+  -- Minimap（mini.map）
+  map("n", "<leader>mm", function() require("mini.map").toggle() end, "切换 minimap")
+  map("n", "<leader>mf", function() require("mini.map").toggle_focus() end, "聚焦 minimap")
+  map("n", "<leader>ms", function() require("mini.map").toggle_side() end, "切换 minimap 侧边")
+  map("n", "<leader>mr", function() require("mini.map").refresh() end, "刷新 minimap")
+
   -- 关闭当前缓冲区（与 cokeline 标签上的 × 行为一致）
   map("n", "<leader>q", function()
     local buffer = require("cokeline.buffers").get_current()

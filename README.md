@@ -47,6 +47,7 @@ Mason 的 `ensure_installed` 默认为空，语言服务器优先使用系统 `P
 |---|---|
 | `<Space>e` | 切换文件树 |
 | `<Space>a` | 切换代码大纲（Aerial），`{` / `}` 跳转上下符号 |
+| `<Space>mm` | 切换 minimap（`mf` 聚焦、`ms` 换侧、`mr` 刷新） |
 | `<Space>t` / `<Space>g` | 查找文件 / 全局搜索（含隐藏文件） |
 | `<Space>s` / `<Space>b` | 智能打开最近文件 / 切换缓冲区 |
 | `<Space>r` / `<Space>h` | 恢复上次搜索 / 查找帮助 |

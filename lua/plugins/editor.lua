@@ -118,9 +118,19 @@ return {
     },
     {
         "JuanZoran/Trans.nvim",
-        build = function() require("Trans").install() end,
+        build = function()
+            require("Trans").install()
+        end,
         cmd = { "Translate", "TransPlay", "TranslateInput" },
         dependencies = { "kkharji/sqlite.lua" },
         opts = {},
+    },
+    {
+        "nvim-mini/mini.map",
+        version = false,
+
+        config = function()
+            require("mini.map").setup()
+        end,
     },
 }
